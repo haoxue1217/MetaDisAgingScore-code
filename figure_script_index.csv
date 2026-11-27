@@ -1,0 +1,177 @@
+﻿Figure,Panel,Module,Script
+Figure 1. Multidimensional aging-clock comparisons,A,01_aging_clocks_and_phenotypes.R,R/phenoage_panels.R
+Figure 1. Multidimensional aging-clock comparisons,B,01_aging_clocks_and_phenotypes.R,R/pac_panels.R
+Figure 1. Multidimensional aging-clock comparisons,C,01_aging_clocks_and_phenotypes.R,R/metaboagemort_panels.R
+Figure 1. Multidimensional aging-clock comparisons,D,01_aging_clocks_and_phenotypes.R,R/phenoage_panels.R
+Figure 1. Multidimensional aging-clock comparisons,E,01_aging_clocks_and_phenotypes.R,R/pac_panels.R
+Figure 1. Multidimensional aging-clock comparisons,F,01_aging_clocks_and_phenotypes.R,R/metaboagemort_panels.R
+Figure 1. Multidimensional aging-clock comparisons,G,01_aging_clocks_and_phenotypes.R,R/phenoage_panels.R
+Figure 1. Multidimensional aging-clock comparisons,H,01_aging_clocks_and_phenotypes.R,R/pac_panels.R
+Figure 1. Multidimensional aging-clock comparisons,I,01_aging_clocks_and_phenotypes.R,R/metaboagemort_panels.R
+Figure 1. Multidimensional aging-clock comparisons,J,01_aging_clocks_and_phenotypes.R,R/phenoage_panels.R
+Figure 1. Multidimensional aging-clock comparisons,K,01_aging_clocks_and_phenotypes.R,R/pac_panels.R
+Figure 1. Multidimensional aging-clock comparisons,L,01_aging_clocks_and_phenotypes.R,R/metaboagemort_panels.R
+Figure 1. Multidimensional aging-clock comparisons,M,01_aging_clocks_and_phenotypes.R,R/pac_panels.R
+Figure 1. Multidimensional aging-clock comparisons,N,01_aging_clocks_and_phenotypes.R,R/phenoage_panels.R
+Figure 1. Multidimensional aging-clock comparisons,O,01_aging_clocks_and_phenotypes.R,R/metaboagemort_panels.R
+Figure 2. Conventional indicators,A,01_aging_clocks_and_phenotypes.R,R/inflammatory_markers_and_adjusted_associations.R
+Figure 2. Conventional indicators,B,01_aging_clocks_and_phenotypes.R,R/inflammatory_markers_and_adjusted_associations.R
+Figure 2. Conventional indicators,C,01_aging_clocks_and_phenotypes.R,R/psychological_distress.R
+Figure 2. Conventional indicators,D,01_aging_clocks_and_phenotypes.R,R/leukocyte_telomere_length.R
+Figure 2. Conventional indicators,E,01_aging_clocks_and_phenotypes.R,R/psychological_distress.R
+Figure 2. Conventional indicators,F,01_aging_clocks_and_phenotypes.R,R/leukocyte_telomere_length.R
+Figure 2. Conventional indicators,G,01_aging_clocks_and_phenotypes.R,R/frailty_distribution_status_and_regression.R
+Figure 2. Conventional indicators,H,01_aging_clocks_and_phenotypes.R,R/frailty_distribution_status_and_regression.R
+Figure 2. Conventional indicators,I,01_aging_clocks_and_phenotypes.R,R/frailty_distribution_status_and_regression.R
+Figure 3. MDAS construction and discrimination,A,02_mdas_construction_and_roc.R,R/gain_importance_and_shap_plotting.R
+Figure 3. MDAS construction and discrimination,A,02_mdas_construction_and_roc.R,R/feature_importance_and_shap_visualization.R
+Figure 3. MDAS construction and discrimination,B,02_mdas_construction_and_roc.R,R/feature_importance_and_shap_visualization.R
+Figure 3. MDAS construction and discrimination,B,02_mdas_construction_and_roc.R,R/signed_feature_weights_and_continuous_mdas.R
+Figure 3. MDAS construction and discrimination,C,02_mdas_construction_and_roc.R,R/mdas_versus_individual_clocks_roc_plotting.R
+Figure 3. MDAS construction and discrimination,D,02_mdas_construction_and_roc.R,R/bmi_stratified_score_distributions.R
+Figure 3. MDAS construction and discrimination,E,02_mdas_construction_and_roc.R,R/bmi_stratified_score_distributions.R
+Figure 4. Longitudinal associations and risk stratification,A,03_longitudinal_survival.R,R/mdas_by_metabolic_phenotype.R
+Figure 4. Longitudinal associations and risk stratification,B,03_longitudinal_survival.R,R/mdas_by_age_group.R
+Figure 4. Longitudinal associations and risk stratification,C,03_longitudinal_survival.R,R/recorded_baseline_morbidity_burden.R
+Figure 4. Longitudinal associations and risk stratification,D,03_longitudinal_survival.R,R/mdas_density_across_phenotypes.R
+Figure 4. Longitudinal associations and risk stratification,E,03_longitudinal_survival.R,R/primary_adjusted_hrs_and_unadjusted_mortality_stratum_hrs.R
+Figure 4. Longitudinal associations and risk stratification,E,03_longitudinal_survival.R,R/original_primary_hr_forest_and_heatmap_rendering.R
+Figure 4. Longitudinal associations and risk stratification,F,03_longitudinal_survival.R,R/primary_adjusted_hrs_and_unadjusted_mortality_stratum_hrs.R
+Figure 4. Longitudinal associations and risk stratification,F,03_longitudinal_survival.R,R/original_hr_significance_heatmap.R
+Figure 4. Longitudinal associations and risk stratification,G,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Figure 4. Longitudinal associations and risk stratification,G,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Figure 4. Longitudinal associations and risk stratification,H,03_longitudinal_survival.R,R/global_mdas_risk_stratum_proportions.R
+Figure 4. Longitudinal associations and risk stratification,I,03_longitudinal_survival.R,R/primary_adjusted_hrs_and_unadjusted_mortality_stratum_hrs.R
+Figure 4. Longitudinal associations and risk stratification,J,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Figure 4. Longitudinal associations and risk stratification,J,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Figure 5. Genetic associations,A,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Figure 5. Genetic associations,B,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Figure 5. Genetic associations,C,04_gwas_and_postgwas.R,R/lead_variant_effects.R
+Figure 5. Genetic associations,D,04_gwas_and_postgwas.R,R/weighted_genetic_burden_correlations.R
+Figure 5. Genetic associations,E,04_gwas_and_postgwas.R,R/individual_variant_associations.R
+Figure 5. Genetic associations,F,04_gwas_and_postgwas.R,R/variant_allele_frequencies.R
+Figure 5. Genetic associations,G,04_gwas_and_postgwas.R,R/variant_allele_frequencies.R
+Figure 5. Genetic associations,H,04_gwas_and_postgwas.R,R/variant_allele_frequencies.R
+Figure 6. Pediatric related-trait analyses,A,05_pediatric_and_sensitivity.R,R/pediatric_allele_frequencies.R
+Figure 6. Pediatric related-trait analyses,B,05_pediatric_and_sensitivity.R,R/pediatric_allele_frequencies.R
+Figure 6. Pediatric related-trait analyses,C,05_pediatric_and_sensitivity.R,R/bcams_genotype_phenotype_analyses.R
+Figure 6. Pediatric related-trait analyses,D,05_pediatric_and_sensitivity.R,R/bcams_biomarker_figures.R
+Figure 6. Pediatric related-trait analyses,E,05_pediatric_and_sensitivity.R,R/bcams_biomarker_figures.R
+Figure 6. Pediatric related-trait analyses,F,05_pediatric_and_sensitivity.R,R/bcams_biomarker_figures.R
+Figure 6. Pediatric related-trait analyses,G,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Figure 6. Pediatric related-trait analyses,H,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 1. Overall study design,Overview,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 2. BioAge and GOLD BioAge,A,01_aging_clocks_and_phenotypes.R,R/bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,B,01_aging_clocks_and_phenotypes.R,R/bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,C,01_aging_clocks_and_phenotypes.R,R/bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,D,01_aging_clocks_and_phenotypes.R,R/bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,E,01_aging_clocks_and_phenotypes.R,R/bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,F,01_aging_clocks_and_phenotypes.R,R/gold_bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,G,01_aging_clocks_and_phenotypes.R,R/gold_bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,H,01_aging_clocks_and_phenotypes.R,R/gold_bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,I,01_aging_clocks_and_phenotypes.R,R/gold_bioage_panels.R
+Supplementary Figure 2. BioAge and GOLD BioAge,J,01_aging_clocks_and_phenotypes.R,R/gold_bioage_panels.R
+Supplementary Figure 3. Lehallier-like proteomic clock,A,01_aging_clocks_and_phenotypes.R,R/lehallier_like_clock_panels.R
+Supplementary Figure 3. Lehallier-like proteomic clock,B,01_aging_clocks_and_phenotypes.R,R/lehallier_like_clock_panels.R
+Supplementary Figure 3. Lehallier-like proteomic clock,C,01_aging_clocks_and_phenotypes.R,R/lehallier_like_clock_panels.R
+Supplementary Figure 3. Lehallier-like proteomic clock,D,01_aging_clocks_and_phenotypes.R,R/lehallier_like_clock_panels.R
+Supplementary Figure 3. Lehallier-like proteomic clock,E,01_aging_clocks_and_phenotypes.R,R/lehallier_like_clock_panels.R
+Supplementary Figure 4. Phenotype pathway enrichment,A,01_aging_clocks_and_phenotypes.R,R/differential_protein_analysis.R
+Supplementary Figure 4. Phenotype pathway enrichment,A,01_aging_clocks_and_phenotypes.R,R/nwmo_differential_proteins_and_pathway_analyses.R
+Supplementary Figure 4. Phenotype pathway enrichment,A,01_aging_clocks_and_phenotypes.R,R/mho_and_muo_differential_proteins_and_enrichment.R
+Supplementary Figure 4. Phenotype pathway enrichment,B,01_aging_clocks_and_phenotypes.R,R/differential_protein_analysis.R
+Supplementary Figure 4. Phenotype pathway enrichment,B,01_aging_clocks_and_phenotypes.R,R/nwmo_differential_proteins_and_pathway_analyses.R
+Supplementary Figure 4. Phenotype pathway enrichment,B,01_aging_clocks_and_phenotypes.R,R/mho_and_muo_differential_proteins_and_enrichment.R
+Supplementary Figure 4. Phenotype pathway enrichment,C,01_aging_clocks_and_phenotypes.R,R/differential_protein_analysis.R
+Supplementary Figure 4. Phenotype pathway enrichment,C,01_aging_clocks_and_phenotypes.R,R/nwmo_differential_proteins_and_pathway_analyses.R
+Supplementary Figure 4. Phenotype pathway enrichment,C,01_aging_clocks_and_phenotypes.R,R/mho_and_muo_differential_proteins_and_enrichment.R
+Supplementary Figure 4. Phenotype pathway enrichment,D,01_aging_clocks_and_phenotypes.R,R/differential_protein_analysis.R
+Supplementary Figure 4. Phenotype pathway enrichment,D,01_aging_clocks_and_phenotypes.R,R/nwmo_differential_proteins_and_pathway_analyses.R
+Supplementary Figure 4. Phenotype pathway enrichment,D,01_aging_clocks_and_phenotypes.R,R/mho_and_muo_differential_proteins_and_enrichment.R
+Supplementary Figure 4. Phenotype pathway enrichment,E,01_aging_clocks_and_phenotypes.R,R/differential_protein_analysis.R
+Supplementary Figure 4. Phenotype pathway enrichment,E,01_aging_clocks_and_phenotypes.R,R/nwmo_differential_proteins_and_pathway_analyses.R
+Supplementary Figure 4. Phenotype pathway enrichment,E,01_aging_clocks_and_phenotypes.R,R/mho_and_muo_differential_proteins_and_enrichment.R
+Supplementary Figure 4. Phenotype pathway enrichment,F,01_aging_clocks_and_phenotypes.R,R/core_protein_heatmap.R
+Supplementary Figure 5. Metabolic aging score,A,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_calculation_and_plots.R
+Supplementary Figure 5. Metabolic aging score,A,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_redraw.R
+Supplementary Figure 5. Metabolic aging score,B,01_aging_clocks_and_phenotypes.R,R/pls_da_aggregates.R
+Supplementary Figure 5. Metabolic aging score,B,01_aging_clocks_and_phenotypes.R,R/pls_da_figures.R
+Supplementary Figure 5. Metabolic aging score,C,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_calculation_and_plots.R
+Supplementary Figure 5. Metabolic aging score,C,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_redraw.R
+Supplementary Figure 5. Metabolic aging score,D,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_calculation_and_plots.R
+Supplementary Figure 5. Metabolic aging score,D,01_aging_clocks_and_phenotypes.R,R/metabolic_aging_score_redraw.R
+Supplementary Figure 6. Metabolic health score,A,01_aging_clocks_and_phenotypes.R,R/metabolic_health_score_calculation_and_plots.R
+Supplementary Figure 6. Metabolic health score,B,01_aging_clocks_and_phenotypes.R,R/pls_da_aggregates.R
+Supplementary Figure 6. Metabolic health score,B,01_aging_clocks_and_phenotypes.R,R/pls_da_figures.R
+Supplementary Figure 6. Metabolic health score,C,01_aging_clocks_and_phenotypes.R,R/metabolic_health_score_calculation_and_plots.R
+Supplementary Figure 6. Metabolic health score,D,01_aging_clocks_and_phenotypes.R,R/metabolic_health_score_calculation_and_plots.R
+Supplementary Figure 7. Model comparison,A,02_mdas_construction_and_roc.R,R/six_model_performance_summary.R
+Supplementary Figure 7. Model comparison,B,02_mdas_construction_and_roc.R,R/six_model_performance_summary.R
+Supplementary Figure 7. Model comparison,C,02_mdas_construction_and_roc.R,R/six_model_performance_summary.R
+Supplementary Figure 7. Model comparison,D,02_mdas_construction_and_roc.R,R/original_xgboost_pairwise_roc_rendering.R
+Supplementary Figure 7. Model comparison,E,02_mdas_construction_and_roc.R,R/original_xgboost_pairwise_roc_rendering.R
+Supplementary Figure 7. Model comparison,F,02_mdas_construction_and_roc.R,R/original_xgboost_pairwise_roc_rendering.R
+Supplementary Figure 8. Integration and reclassification,A,02_mdas_construction_and_roc.R,R/observed_feature_recovery.R
+Supplementary Figure 8. Integration and reclassification,A,02_mdas_construction_and_roc.R,R/repeated_participant_level_classifiers.R
+Supplementary Figure 8. Integration and reclassification,A,02_mdas_construction_and_roc.R,R/repeated_auc_and_pairwise_plots.R
+Supplementary Figure 8. Integration and reclassification,B,04_gwas_and_postgwas.R,R/go_kegg_enrichment.R
+Supplementary Figure 8. Integration and reclassification,B,04_gwas_and_postgwas.R,R/go_kegg_figures.R
+Supplementary Figure 8. Integration and reclassification,C,04_gwas_and_postgwas.R,R/go_kegg_enrichment.R
+Supplementary Figure 8. Integration and reclassification,C,04_gwas_and_postgwas.R,R/go_kegg_figures.R
+Supplementary Figure 8. Integration and reclassification,D-F,02_mdas_construction_and_roc.R,R/original_classification_calibration.R
+Supplementary Figure 8. Integration and reclassification,G-H,03_longitudinal_survival.R,R/corrected_nri_and_idi.R
+Supplementary Figure 8. Integration and reclassification,G-H,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 9. MDAS_clean sensitivity,A,05_pediatric_and_sensitivity.R,R/feature_correlation_distribution.R
+Supplementary Figure 9. MDAS_clean sensitivity,B-D,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 9. MDAS_clean sensitivity,E,05_pediatric_and_sensitivity.R,R/original_mdas_clean_correlation_renderer.R
+Supplementary Figure 10. Disease KM curves,A,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,B,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,C,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,D,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,E,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,F,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,G,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,H,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 10. Disease KM curves,I,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 11. Age and phenotype strata,A,03_longitudinal_survival.R,R/young_adult_cox_models.R
+Supplementary Figure 11. Age and phenotype strata,A,03_longitudinal_survival.R,R/young_adult_forest.R
+Supplementary Figure 11. Age and phenotype strata,B,03_longitudinal_survival.R,R/youngest_adult_subgroup_source.R
+Supplementary Figure 11. Age and phenotype strata,C,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Supplementary Figure 11. Age and phenotype strata,C,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 11. Age and phenotype strata,D,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Supplementary Figure 11. Age and phenotype strata,D,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 11. Age and phenotype strata,E,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Supplementary Figure 11. Age and phenotype strata,E,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 11. Age and phenotype strata,F,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Supplementary Figure 11. Age and phenotype strata,F,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 12. Baseline-morbidity-free sensitivity,A,03_longitudinal_survival.R,R/supplementary_association_re_estimation.R
+Supplementary Figure 12. Baseline-morbidity-free sensitivity,A,03_longitudinal_survival.R,R/corrected_supplementary_figures.R
+Supplementary Figure 12. Baseline-morbidity-free sensitivity,B,03_longitudinal_survival.R,R/baseline_morbidity_free_distributions.R
+Supplementary Figure 12. Baseline-morbidity-free sensitivity,C,03_longitudinal_survival.R,R/baseline_morbidity_free_distributions.R
+Supplementary Figure 13. Locus annotation,A,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,B,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,C,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,D,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,E,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,F,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,G,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 13. Locus annotation,H,04_gwas_and_postgwas.R,R/additional_figure_functions.R
+Supplementary Figure 14. MR and colocalization,A,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Supplementary Figure 14. MR and colocalization,B,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Supplementary Figure 14. MR and colocalization,C,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Supplementary Figure 14. MR and colocalization,D,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Supplementary Figure 14. MR and colocalization,E,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Supplementary Figure 14. MR and colocalization,F,04_gwas_and_postgwas.R,R/mr_and_regional_colocalization_source.R
+Response Figure 1. Additional integration evidence,A,02_mdas_construction_and_roc.R,R/observed_feature_recovery.R
+Response Figure 1. Additional integration evidence,A,02_mdas_construction_and_roc.R,R/repeated_participant_level_classifiers.R
+Response Figure 1. Additional integration evidence,A,02_mdas_construction_and_roc.R,R/repeated_auc_and_pairwise_plots.R
+Response Figure 1. Additional integration evidence,B,02_mdas_construction_and_roc.R,R/participant_probability_scatterplots.R
+Response Figure 1. Additional integration evidence,C-D,04_gwas_and_postgwas.R,R/go_kegg_enrichment.R
+Response Figure 1. Additional integration evidence,C-D,04_gwas_and_postgwas.R,R/go_kegg_figures.R
+Response Figure 1. Additional integration evidence,E,04_gwas_and_postgwas.R,R/cross_omics_correlation_network.R
+Response Figure 2. Age relationships and six-factor prediction,A and C,03_longitudinal_survival.R,R/longitudinal_setup.R
+Response Figure 2. Age relationships and six-factor prediction,A and C,03_longitudinal_survival.R,R/cross_sectional_age_relationships.R
+Response Figure 2. Age relationships and six-factor prediction,B and D,03_longitudinal_survival.R,R/chronological_age_on_each_int_score.R
+Response Figure 2. Age relationships and six-factor prediction,E-H,03_longitudinal_survival.R,R/six_factor_input_preparation.R
+Response Figure 2. Age relationships and six-factor prediction,E-H,03_longitudinal_survival.R,R/six_factor_cox_prediction_and_paired_bootstrap.R
+Response Figure 2. Age relationships and six-factor prediction,E-H,03_longitudinal_survival.R,R/six_factor_performance_figures.R

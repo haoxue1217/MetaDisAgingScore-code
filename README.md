@@ -28,7 +28,7 @@ Each numbered module can also locate and load `00_utils_and_themes.R` automatica
 | --- | --- | --- |
 | UK Biobank cohort preparation, aging clocks, MDAS scoring, PLS-DA, and survival modeling | Approved UK Biobank data access | Baseline phenotypes, proteomic and metabolomic profiles, hospital inpatient records, and prepared cohort/model objects |
 | BCAMS genotype, phenotype, and biomarker analyses | Approved BCAMS data access | Authorized BCAMS datasets and summary statistics |
-| Mendelian randomization and colocalization plotting | Bundled summary inputs | Summary tables under `source_data/MR` and `source_data/coloc` (no OpenGWAS token required in plotting mode) |
+| Mendelian randomization and colocalization plotting | Permitted summary inputs | Place permitted summary tables under `source_data/MR` and `source_data/coloc` (no OpenGWAS token required in plotting mode) |
 | Live Mendelian randomization and regional queries via OpenGWAS | Authorized OpenGWAS access | `OPENGWAS_JWT` environment variable and estimation flags enabled |
 | PLS-DA and GO/KEGG enrichment figure rendering | Precomputed summary outputs | PLS-DA summaries and pathway enrichment tables |
 
@@ -53,5 +53,13 @@ Optional environment variables include `MDAS_BASELINE_FILE`, `MDAS_PROTEOMIC_FIL
 
 - **Controlled-access cohort data:** Individual-level UK Biobank and BCAMS records, fitted workspace objects, and API credentials are not included in this repository and require appropriate data access approvals.
 - **Survival and risk models:** Cox models evaluate longitudinal outcomes up to the administrative censoring date of 30 November 2022, with outcome-specific baseline exclusions where applicable; net-risk analyses treat competing deaths as censoring.
-- **Score weights and evaluation:** XGBoost models were trained on class-balanced training data, weight signs for the continuous scores were derived from SHAP values , and downstream longitudinal cross-validation evaluated outcome prediction given those scores.
+- **Score weights and evaluation:** XGBoost models were trained on class-balanced training data, weight signs for the continuous scores were derived from SHAP values, and downstream longitudinal cross-validation evaluated outcome prediction given those scores.
 - **External platform panels:** Panels generated from external tools or browser platforms (such as FUMA or LocusZoom) require their corresponding platform exports rather than standalone R scripts.
+
+
+### Files distributed with the code
+
+This code-only repository contains R scripts, documentation, and the figure-to-script index.
+The MR and colocalization plotting stages require separately supplied permitted summary
+inputs under source_data/MR and source_data/coloc. Participant records and fitted
+workspaces are available only through the relevant controlled access pathways.
