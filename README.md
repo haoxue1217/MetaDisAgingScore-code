@@ -1,4 +1,4 @@
-# MDAS Supplementary Analysis Code
+# MDAS Analysis Code
 
 This repository provides the R analysis and plotting scripts for the MetaDisAging Score (MDAS) study. The five numbered module scripts register named analysis stages implemented under `R/`, and `figure_script_index.csv` maps figure panels to their corresponding scripts.
 
