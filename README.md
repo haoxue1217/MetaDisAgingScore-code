@@ -53,5 +53,5 @@ Optional environment variables include `MDAS_BASELINE_FILE`, `MDAS_PROTEOMIC_FIL
 
 - **Controlled-access cohort data:** Individual-level UK Biobank and BCAMS records, fitted workspace objects, and API credentials are not included in this repository and require appropriate data access approvals.
 - **Survival and risk models:** Cox models evaluate longitudinal outcomes up to the administrative censoring date of 30 November 2022, with outcome-specific baseline exclusions where applicable; net-risk analyses treat competing deaths as censoring.
-- **Score weights and evaluation:** XGBoost models were trained on class-balanced training data, weight signs for the continuous scores were derived from SHAP values in the 7,474-participant evaluation set, and downstream longitudinal cross-validation evaluated outcome prediction given those scores.
+- **Score weights and evaluation:** XGBoost models were trained on class-balanced training data, weight signs for the continuous scores were derived from SHAP values , and downstream longitudinal cross-validation evaluated outcome prediction given those scores.
 - **External platform panels:** Panels generated from external tools or browser platforms (such as FUMA or LocusZoom) require their corresponding platform exports rather than standalone R scripts.
